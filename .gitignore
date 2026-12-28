@@ -1,1 +1,12 @@
 /dist/
+# AI Dev Home: secrets and runtime files stay out of Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+.venv/
+node_modules/
+.omc/
+.pytest_cache/
