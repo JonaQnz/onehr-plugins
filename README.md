@@ -56,4 +56,4 @@ Submissions must not contain credentials or patient data. They are visible as so
 
 ## License
 
-The license of each plugin is stated in its `package.json` and in the catalogue entry.
+The plugins are licensed under the [MIT License](LICENSE), like OnEHR itself. Code systems such as ICD-10-GM, OPS, ATC or LOINC are not included; the plugins load them from their publishers, whose terms apply.
